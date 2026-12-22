@@ -8,7 +8,7 @@ A product management case study by Kunal Yadav. It looks at Google Search Consol
 
 | | |
 |---|---|
-| **Problem** | An agency account manager checks 10 to 30 client sites every week. Search Console allows up to 1,000 properties per account, but analysis and alerts are still one property at a time. Finding "which client changed?" means opening each property in turn. |
+| **Problem** | An agency account manager typically checks 10 to 30 client sites every week (assumption, to be validated in interviews). Search Console allows up to 1,000 properties per account, but analysis and alerts are still one property at a time. Finding "which client changed?" means opening each property in turn. |
 | **Insight** | The product is organised around the *property*. Agency work is organised around the *portfolio*. Teams with engineers close the gap with the API, BigQuery or Looker Studio. Small agencies close it by hand. |
 | **Proposed feature** | **Agency Overview**: one table of every property the user can access, showing week-over-week change and new issue flags, with private labels and threshold alerts sent as a single weekly digest. |
 | **How we would measure it** | North star: the weekly share of flagged changes whose property report a user opens within 3 days. Inputs: Overview adoption, alert set-up, digest click-through, time to first view. Guardrails: digest mutes, load time, "Not useful" alert rate, negative feedback. |
